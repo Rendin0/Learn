@@ -1,0 +1,19 @@
+
+print("Also try Visualize to understand code.")from typing import List
+
+def validate_email(email: str) -> bool:
+    return "@" in email and "." in email
+
+def validate_password(password: str) -> bool:
+    return len(password) >= 8
+
+def validate_user(email: str, password: str) -> List[str]:
+    errors = []
+
+    if not validate_email(email):
+        errors.append("Неправильный email")
+
+    if not validate_password(password):
+        errors.append("Неправильный пароль")
+
+    return erro

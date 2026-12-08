@@ -1,0 +1,13 @@
+special_symbols = "[!@#$%^&*()?\|/]"
+mail = int(input("Введите свою почту gmail"))
+regex_mail = "[a-z]{3,}[@][a-z]{3,}\.[a-z]{3,}"
+password = int(input("Введите пароль содержанием специальных символов минимум 8 символов"))
+
+def check_password(password):
+    for char in passoword:
+        if char in special_symbols and password >= 8:
+            print("Красава марат чёткий пароль")
+    for char in mail:
+        if char in regex_mail:
+            print("Красава марат чёткая почта")
+
